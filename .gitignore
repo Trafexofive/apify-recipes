@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+out*.csv
+shots/
+texts/
+.env
