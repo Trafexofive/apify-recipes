@@ -5,14 +5,14 @@ a CSV, runs an [Apify](https://apify.com) actor and writes the result to a file.
 
 | Job | Script | Actor it uses | Price of the actor |
 |---|---|---|---|
-| Get an email, phone and LinkedIn page for each company website | [`emails_from_websites.py`](recipes/emails_from_websites.py) | [Website Contact Extractor](https://apify.com/cleverlord/website-contact-extractor) | $2.50 per 1,000 sites with a contact |
+| Get an email, phone and LinkedIn page for each company website | [`emails_from_websites.py`](recipes/emails_from_websites.py) | [Contact Extractor](https://apify.com/cleverlord/website-contact-extractor) | $2.50 per 1,000 sites with a contact |
 | Find out who on a list uses Shopify, HubSpot, WordPress ... | [`who_uses_this_tool.py`](recipes/who_uses_this_tool.py) | [Website Tech Stack Detector](https://apify.com/cleverlord/website-tech-stack-detector) | $2.00 per 1,000 sites analysed |
 | See which domains expire soon | [`domains_about_to_expire.py`](recipes/domains_about_to_expire.py) | [Domain Checker](https://apify.com/cleverlord/domain-whois-checker) | $1.00 per 1,000 domains |
 | Save full-page screenshots without cookie banners | [`save_screenshots.py`](recipes/save_screenshots.py) | [Website Screenshot](https://apify.com/cleverlord/website-screenshot) | $3.00 per 1,000 pictures |
 | Turn scans, receipt photos and PDFs into text files | [`scans_to_text.py`](recipes/scans_to_text.py) | [Image to Text OCR](https://apify.com/cleverlord/image-to-text) | $3.00 per 1,000 pages |
 
-**Disclosure:** I wrote these actors, and I earn money when people use them. Failed rows (dead sites, blocked pages, unreadable
-files) are not charged. The scripts are free to use and change.
+**Disclosure:** I wrote these actors, and I earn money when people use them. Dead sites, blocked pages and broken files are
+free. A missing web page (404) costs $0.001 with the screenshot actor, a blank or unreadable page $0.001 with the OCR actor. The scripts are free to use and change.
 
 ## Set up
 
